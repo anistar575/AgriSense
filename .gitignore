@@ -1,0 +1,44 @@
+# Python virtual environments & bytecode
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Testing & logs
+.pytest_cache/
+*.log
+
+# Frontend dependencies & build artifacts
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+.vite/
+frontend/.vite/
+
+# Environment secrets (NEVER commit real API keys)
+.env
+backend/.env
+frontend/.env
+*.env.local
+
+# Raw datasets (oversized / reproducible via backend/scripts/fetch_real_data.py)
+data/raw/
+
+# Runtime user-generated stores (auto-initialized to [] on startup)
+data/processed/saved_locations.json
+data/processed/prediction_history.json
+
+# Keep trained models & normalized datasets tracked so deployments boot immediately:
+#   models/*.joblib
+#   data/processed/*.csv
+#   data/processed/metadata_catalog.json
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

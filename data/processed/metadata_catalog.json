@@ -1,0 +1,4160 @@
+{
+  "generated_at": "2026-12-22T06:44:37.931277+00:00",
+  "units": {
+    "area": "hectare (ha)",
+    "production": "metric tonne (t)",
+    "yield": "tonnes / hectare (t/ha)",
+    "price": "INR / tonne (₹/t)",
+    "coconut_nut_to_tonne_factor": 0.001,
+    "soil_npk": "kg/ha (ratio index as in ICAR/Kaggle dataset)",
+    "temperature": "°C",
+    "humidity": "%",
+    "rainfall": "mm"
+  },
+  "states": [
+    "Andaman and Nicobar Islands",
+    "Andhra Pradesh",
+    "Arunachal Pradesh",
+    "Assam",
+    "Bihar",
+    "Chandigarh",
+    "Chhattisgarh",
+    "Dadra and Nagar Haveli",
+    "Goa",
+    "Gujarat",
+    "Haryana",
+    "Himachal Pradesh",
+    "Jammu and Kashmir",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Odisha",
+    "Puducherry",
+    "Punjab",
+    "Rajasthan",
+    "Sikkim",
+    "Tamil Nadu",
+    "Telangana",
+    "Tripura",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+  ],
+  "price_states": [
+    "Andhra Pradesh",
+    "Karnataka",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Punjab",
+    "Tamil Nadu",
+    "Telangana",
+    "Uttar Pradesh"
+  ],
+  "districts_by_state": {
+    "Andaman and Nicobar Islands": [
+      "Nicobars",
+      "North And Middle Andaman",
+      "South Andamans"
+    ],
+    "Andhra Pradesh": [
+      "Anantapur",
+      "Chittoor",
+      "East Godavari",
+      "Guntur",
+      "Kadapa",
+      "Krishna",
+      "Kurnool",
+      "Prakasam",
+      "Spsr Nellore",
+      "Srikakulam",
+      "Visakhapatanam",
+      "Vizianagaram",
+      "West Godavari"
+    ],
+    "Arunachal Pradesh": [
+      "Anjaw",
+      "Changlang",
+      "Dibang Valley",
+      "East Kameng",
+      "East Siang",
+      "Kurung Kumey",
+      "Lohit",
+      "Longding",
+      "Lower Dibang Valley",
+      "Lower Subansiri",
+      "Namsai",
+      "Papum Pare",
+      "Tawang",
+      "Tirap",
+      "Upper Siang",
+      "Upper Subansiri",
+      "West Kameng",
+      "West Siang"
+    ],
+    "Assam": [
+      "Baksa",
+      "Barpeta",
+      "Bongaigaon",
+      "Cachar",
+      "Chirang",
+      "Darrang",
+      "Dhemaji",
+      "Dhubri",
+      "Dibrugarh",
+      "Dima Hasao",
+      "Goalpara",
+      "Golaghat",
+      "Hailakandi",
+      "Jorhat",
+      "Kamrup",
+      "Kamrup Metro",
+      "Karbi Anglong",
+      "Karimganj",
+      "Kokrajhar",
+      "Lakhimpur",
+      "Marigaon",
+      "Nagaon",
+      "Nalbari",
+      "Sivasagar",
+      "Sonitpur",
+      "Tinsukia",
+      "Udalguri"
+    ],
+    "Bihar": [
+      "Araria",
+      "Arwal",
+      "Aurangabad",
+      "Banka",
+      "Begusarai",
+      "Bhagalpur",
+      "Bhojpur",
+      "Buxar",
+      "Darbhanga",
+      "Gaya",
+      "Gopalganj",
+      "Jamui",
+      "Jehanabad",
+      "Kaimur (Bhabua)",
+      "Katihar",
+      "Khagaria",
+      "Kishanganj",
+      "Lakhisarai",
+      "Madhepura",
+      "Madhubani",
+      "Munger",
+      "Muzaffarpur",
+      "Nalanda",
+      "Nawada",
+      "Pashchim Champaran",
+      "Patna",
+      "Purbi Champaran",
+      "Purnia",
+      "Rohtas",
+      "Saharsa",
+      "Samastipur",
+      "Saran",
+      "Sheikhpura",
+      "Sheohar",
+      "Sitamarhi",
+      "Siwan",
+      "Supaul",
+      "Vaishali"
+    ],
+    "Chandigarh": [
+      "Chandigarh"
+    ],
+    "Chhattisgarh": [
+      "Balod",
+      "Baloda Bazar",
+      "Balrampur",
+      "Bastar",
+      "Bemetara",
+      "Bijapur",
+      "Bilaspur",
+      "Dantewada",
+      "Dhamtari",
+      "Durg",
+      "Gariyaband",
+      "Janjgir-Champa",
+      "Jashpur",
+      "Kabirdham",
+      "Kanker",
+      "Kondagaon",
+      "Korba",
+      "Korea",
+      "Mahasamund",
+      "Mungeli",
+      "Narayanpur",
+      "Raigarh",
+      "Raipur",
+      "Rajnandgaon",
+      "Sukma",
+      "Surajpur",
+      "Surguja"
+    ],
+    "Dadra and Nagar Haveli": [
+      "Dadra And Nagar Haveli"
+    ],
+    "Goa": [
+      "North Goa",
+      "South Goa"
+    ],
+    "Gujarat": [
+      "Ahmadabad",
+      "Amreli",
+      "Anand",
+      "Banas Kantha",
+      "Bharuch",
+      "Bhavnagar",
+      "Dang",
+      "Dohad",
+      "Gandhinagar",
+      "Jamnagar",
+      "Junagadh",
+      "Kachchh",
+      "Kheda",
+      "Mahesana",
+      "Narmada",
+      "Navsari",
+      "Panch Mahals",
+      "Patan",
+      "Porbandar",
+      "Rajkot",
+      "Sabar Kantha",
+      "Surat",
+      "Surendranagar",
+      "Tapi",
+      "Vadodara",
+      "Valsad"
+    ],
+    "Haryana": [
+      "Ambala",
+      "Bhiwani",
+      "Faridabad",
+      "Fatehabad",
+      "Gurgaon",
+      "Hisar",
+      "Jhajjar",
+      "Jind",
+      "Kaithal",
+      "Karnal",
+      "Kurukshetra",
+      "Mahendragarh",
+      "Mewat",
+      "Palwal",
+      "Panchkula",
+      "Panipat",
+      "Rewari",
+      "Rohtak",
+      "Sirsa",
+      "Sonipat",
+      "Yamunanagar"
+    ],
+    "Himachal Pradesh": [
+      "Bilaspur",
+      "Chamba",
+      "Hamirpur",
+      "Kangra",
+      "Kinnaur",
+      "Kullu",
+      "Lahul And Spiti",
+      "Mandi",
+      "Shimla",
+      "Sirmaur",
+      "Solan",
+      "Una"
+    ],
+    "Jammu and Kashmir": [
+      "Anantnag",
+      "Badgam",
+      "Bandipora",
+      "Baramulla",
+      "Doda",
+      "Ganderbal",
+      "Jammu",
+      "Kargil",
+      "Kathua",
+      "Kishtwar",
+      "Kulgam",
+      "Kupwara",
+      "Leh Ladakh",
+      "Poonch",
+      "Pulwama",
+      "Rajauri",
+      "Ramban",
+      "Reasi",
+      "Samba",
+      "Shopian",
+      "Srinagar",
+      "Udhampur"
+    ],
+    "Jharkhand": [
+      "Bokaro",
+      "Chatra",
+      "Deoghar",
+      "Dhanbad",
+      "Dumka",
+      "East Singhbum",
+      "Garhwa",
+      "Giridih",
+      "Godda",
+      "Gumla",
+      "Hazaribagh",
+      "Jamtara",
+      "Khunti",
+      "Koderma",
+      "Latehar",
+      "Lohardaga",
+      "Pakur",
+      "Palamu",
+      "Ramgarh",
+      "Ranchi",
+      "Sahebganj",
+      "Saraikela Kharsawan",
+      "Simdega",
+      "West Singhbhum"
+    ],
+    "Karnataka": [
+      "Bagalkot",
+      "Bangalore Rural",
+      "Belgaum",
+      "Bellary",
+      "Bengaluru Urban",
+      "Bidar",
+      "Bijapur",
+      "Chamarajanagar",
+      "Chikballapur",
+      "Chikmagalur",
+      "Chitradurga",
+      "Dakshin Kannad",
+      "Davangere",
+      "Dharwad",
+      "Gadag",
+      "Gulbarga",
+      "Hassan",
+      "Haveri",
+      "Kodagu",
+      "Kolar",
+      "Koppal",
+      "Mandya",
+      "Mysore",
+      "Raichur",
+      "Ramanagara",
+      "Shimoga",
+      "Tumkur",
+      "Udupi",
+      "Uttar Kannad",
+      "Yadgir"
+    ],
+    "Kerala": [
+      "Alappuzha",
+      "Ernakulam",
+      "Idukki",
+      "Kannur",
+      "Kasaragod",
+      "Kollam",
+      "Kottayam",
+      "Kozhikode",
+      "Malappuram",
+      "Palakkad",
+      "Pathanamthitta",
+      "Thiruvananthapuram",
+      "Thrissur",
+      "Wayanad"
+    ],
+    "Madhya Pradesh": [
+      "Agar Malwa",
+      "Alirajpur",
+      "Anuppur",
+      "Ashoknagar",
+      "Balaghat",
+      "Barwani",
+      "Betul",
+      "Bhind",
+      "Bhopal",
+      "Burhanpur",
+      "Chhatarpur",
+      "Chhindwara",
+      "Damoh",
+      "Datia",
+      "Dewas",
+      "Dhar",
+      "Dindori",
+      "Guna",
+      "Gwalior",
+      "Harda",
+      "Hoshangabad",
+      "Indore",
+      "Jabalpur",
+      "Jhabua",
+      "Katni",
+      "Khandwa",
+      "Khargone",
+      "Mandla",
+      "Mandsaur",
+      "Morena",
+      "Narsinghpur",
+      "Neemuch",
+      "Panna",
+      "Raisen",
+      "Rajgarh",
+      "Ratlam",
+      "Rewa",
+      "Sagar",
+      "Satna",
+      "Sehore",
+      "Seoni",
+      "Shahdol",
+      "Shajapur",
+      "Sheopur",
+      "Shivpuri",
+      "Sidhi",
+      "Singrauli",
+      "Tikamgarh",
+      "Ujjain",
+      "Umaria",
+      "Vidisha"
+    ],
+    "Maharashtra": [
+      "Ahmednagar",
+      "Akola",
+      "Amravati",
+      "Aurangabad",
+      "Beed",
+      "Bhandara",
+      "Buldhana",
+      "Chandrapur",
+      "Dhule",
+      "Gadchiroli",
+      "Gondia",
+      "Hingoli",
+      "Jalgaon",
+      "Jalna",
+      "Kolhapur",
+      "Latur",
+      "Mumbai",
+      "Nagpur",
+      "Nanded",
+      "Nandurbar",
+      "Nashik",
+      "Osmanabad",
+      "Palghar",
+      "Parbhani",
+      "Pune",
+      "Raigad",
+      "Ratnagiri",
+      "Sangli",
+      "Satara",
+      "Sindhudurg",
+      "Solapur",
+      "Thane",
+      "Wardha",
+      "Washim",
+      "Yavatmal"
+    ],
+    "Manipur": [
+      "Bishnupur",
+      "Chandel",
+      "Churachandpur",
+      "Imphal East",
+      "Imphal West",
+      "Senapati",
+      "Tamenglong",
+      "Thoubal",
+      "Ukhrul"
+    ],
+    "Meghalaya": [
+      "East Garo Hills",
+      "East Jaintia Hills",
+      "East Khasi Hills",
+      "North Garo Hills",
+      "Ri Bhoi",
+      "South Garo Hills",
+      "South West Garo Hills",
+      "South West Khasi Hills",
+      "West Garo Hills",
+      "West Jaintia Hills",
+      "West Khasi Hills"
+    ],
+    "Mizoram": [
+      "Aizawl",
+      "Champhai",
+      "Kolasib",
+      "Lawngtlai",
+      "Lunglei",
+      "Mamit",
+      "Saiha",
+      "Serchhip"
+    ],
+    "Nagaland": [
+      "Dimapur",
+      "Kiphire",
+      "Kohima",
+      "Longleng",
+      "Mokokchung",
+      "Mon",
+      "Peren",
+      "Phek",
+      "Tuensang",
+      "Wokha",
+      "Zunheboto"
+    ],
+    "Odisha": [
+      "Anugul",
+      "Balangir",
+      "Baleshwar",
+      "Bargarh",
+      "Bhadrak",
+      "Boudh",
+      "Cuttack",
+      "Deogarh",
+      "Dhenkanal",
+      "Gajapati",
+      "Ganjam",
+      "Jagatsinghapur",
+      "Jajapur",
+      "Jharsuguda",
+      "Kalahandi",
+      "Kandhamal",
+      "Kendrapara",
+      "Kendujhar",
+      "Khordha",
+      "Koraput",
+      "Malkangiri",
+      "Mayurbhanj",
+      "Nabarangpur",
+      "Nayagarh",
+      "Nuapada",
+      "Puri",
+      "Rayagada",
+      "Sambalpur",
+      "Sonepur",
+      "Sundargarh"
+    ],
+    "Puducherry": [
+      "Karaikal",
+      "Mahe",
+      "Pondicherry",
+      "Yanam"
+    ],
+    "Punjab": [
+      "Amritsar",
+      "Barnala",
+      "Bathinda",
+      "Faridkot",
+      "Fatehgarh Sahib",
+      "Fazilka",
+      "Firozepur",
+      "Firozpur",
+      "Gurdaspur",
+      "Hoshiarpur",
+      "Jalandhar",
+      "Kapurthala",
+      "Ludhiana",
+      "Mansa",
+      "Moga",
+      "Muktsar",
+      "Nawanshahr",
+      "Pathankot",
+      "Patiala",
+      "Rupnagar",
+      "S.A.S Nagar",
+      "Sangrur",
+      "Tarn Taran"
+    ],
+    "Rajasthan": [
+      "Ajmer",
+      "Alwar",
+      "Banswara",
+      "Baran",
+      "Barmer",
+      "Bharatpur",
+      "Bhilwara",
+      "Bikaner",
+      "Bundi",
+      "Chittorgarh",
+      "Churu",
+      "Dausa",
+      "Dholpur",
+      "Dungarpur",
+      "Ganganagar",
+      "Hanumangarh",
+      "Jaipur",
+      "Jaisalmer",
+      "Jalore",
+      "Jhalawar",
+      "Jhunjhunu",
+      "Jodhpur",
+      "Karauli",
+      "Kota",
+      "Nagaur",
+      "Pali",
+      "Pratapgarh",
+      "Rajsamand",
+      "Sawai Madhopur",
+      "Sikar",
+      "Sirohi",
+      "Tonk",
+      "Udaipur"
+    ],
+    "Sikkim": [
+      "East District",
+      "North District",
+      "South District",
+      "West District"
+    ],
+    "Tamil Nadu": [
+      "Ariyalur",
+      "Coimbatore",
+      "Cuddalore",
+      "Dharmapuri",
+      "Dindigul",
+      "Erode",
+      "Kanchipuram",
+      "Kanniyakumari",
+      "Karur",
+      "Krishnagiri",
+      "Madurai",
+      "Nagapattinam",
+      "Namakkal",
+      "Perambalur",
+      "Pudukkottai",
+      "Ramanathapuram",
+      "Salem",
+      "Sivaganga",
+      "Thanjavur",
+      "The Nilgiris",
+      "Theni",
+      "Thiruvallur",
+      "Thiruvarur",
+      "Tiruchirappalli",
+      "Tirunelveli",
+      "Tiruppur",
+      "Tiruvannamalai",
+      "Tuticorin",
+      "Vellore",
+      "Villupuram",
+      "Virudhunagar"
+    ],
+    "Telangana": [
+      "Adilabad",
+      "Hyderabad",
+      "Karimnagar",
+      "Khammam",
+      "Mahabubnagar",
+      "Mahbubnagar",
+      "Medak",
+      "Nalgonda",
+      "Nizamabad",
+      "Rangareddi",
+      "Warangal"
+    ],
+    "Tripura": [
+      "Dhalai",
+      "Gomati",
+      "Khowai",
+      "North Tripura",
+      "Sepahijala",
+      "South Tripura",
+      "Unakoti",
+      "West Tripura"
+    ],
+    "Uttar Pradesh": [
+      "Agra",
+      "Aligarh",
+      "Allahabad",
+      "Ambedkar Nagar",
+      "Amethi",
+      "Amroha",
+      "Auraiya",
+      "Azamgarh",
+      "Baghpat",
+      "Bahraich",
+      "Ballia",
+      "Balrampur",
+      "Banda",
+      "Barabanki",
+      "Bareilly",
+      "Basti",
+      "Bijnor",
+      "Budaun",
+      "Bulandshahr",
+      "Chandauli",
+      "Chitrakoot",
+      "Deoria",
+      "Etah",
+      "Etawah",
+      "Faizabad",
+      "Farrukhabad",
+      "Fatehpur",
+      "Firozabad",
+      "Gautam Buddha Nagar",
+      "Ghaziabad",
+      "Ghazipur",
+      "Gonda",
+      "Gorakhpur",
+      "Hamirpur",
+      "Hapur",
+      "Hardoi",
+      "Hathras",
+      "Jalaun",
+      "Jaunpur",
+      "Jhansi",
+      "Kannauj",
+      "Kanpur Dehat",
+      "Kanpur Nagar",
+      "Kasganj",
+      "Kaushambi",
+      "Kheri",
+      "Kushi Nagar",
+      "Lalitpur",
+      "Lucknow",
+      "Maharajganj",
+      "Mahoba",
+      "Mainpuri",
+      "Mathura",
+      "Mau",
+      "Meerut",
+      "Mirzapur",
+      "Moradabad",
+      "Muzaffarnagar",
+      "Pilibhit",
+      "Pratapgarh",
+      "Rae Bareli",
+      "Rampur",
+      "Saharanpur",
+      "Sambhal",
+      "Sant Kabeer Nagar",
+      "Sant Ravidas Nagar",
+      "Shahjahanpur",
+      "Shamli",
+      "Shravasti",
+      "Siddharth Nagar",
+      "Sitapur",
+      "Sonbhadra",
+      "Sultanpur",
+      "Unnao",
+      "Varanasi"
+    ],
+    "Uttarakhand": [
+      "Almora",
+      "Bageshwar",
+      "Chamoli",
+      "Champawat",
+      "Dehradun",
+      "Haridwar",
+      "Nainital",
+      "Pauri Garhwal",
+      "Pithoragarh",
+      "Rudra Prayag",
+      "Tehri Garhwal",
+      "Udam Singh Nagar",
+      "Uttar Kashi"
+    ],
+    "West Bengal": [
+      "24 Paraganas North",
+      "24 Paraganas South",
+      "Bankura",
+      "Bardhaman",
+      "Birbhum",
+      "Coochbehar",
+      "Darjeeling",
+      "Dinajpur Dakshin",
+      "Dinajpur Uttar",
+      "Hooghly",
+      "Howrah",
+      "Jalpaiguri",
+      "Maldah",
+      "Medinipur East",
+      "Medinipur West",
+      "Murshidabad",
+      "Nadia",
+      "Purulia"
+    ]
+  },
+  "seasons": [
+    "Autumn",
+    "Kharif",
+    "Rabi",
+    "Summer",
+    "Whole Year",
+    "Winter"
+  ],
+  "soil_crops": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "price_crops": [
+    "blackgram",
+    "chickpea",
+    "cotton",
+    "groundnut",
+    "maize",
+    "mungbean",
+    "mustard",
+    "onion",
+    "pigeonpeas",
+    "potato",
+    "rice",
+    "soybean",
+    "tomato",
+    "wheat"
+  ],
+  "core_tri_dataset_crops": [
+    "blackgram",
+    "chickpea",
+    "cotton",
+    "maize",
+    "mungbean",
+    "pigeonpeas",
+    "rice"
+  ],
+  "yield_and_price_crops": [
+    "blackgram",
+    "chickpea",
+    "cotton",
+    "groundnut",
+    "maize",
+    "mungbean",
+    "mustard",
+    "onion",
+    "pigeonpeas",
+    "potato",
+    "rice",
+    "soybean",
+    "tomato",
+    "wheat"
+  ],
+  "year_range_yield": [
+    1997,
+    2026
+  ],
+  "year_month_range_price": [
+    "2016-01",
+    "2026-12"
+  ],
+  "summary_counts": {
+    "clean_soil_climate_rows": 2200,
+    "clean_yield_history_rows": 229916,
+    "monthly_mandi_prices_rows": 3539,
+    "total_states": 33,
+    "total_state_district_pairs": 654,
+    "total_crops": 94,
+    "soil_crop_count": 22,
+    "yield_crop_count": 91,
+    "price_crop_count": 14
+  },
+  "crops": {
+    "apple": {
+      "crop_id": "apple",
+      "display_name": "Apple",
+      "has_soil_profile": true,
+      "has_yield_history": false,
+      "has_price_history": false,
+      "raw_aliases": [
+        "apple"
+      ],
+      "seasons": [],
+      "state_count": 0,
+      "yield_records": 0,
+      "median_yield_tonnes_ha": null,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 0.0,
+          "q1": 10.0,
+          "median": 24.0,
+          "q3": 30.0,
+          "max": 40.0
+        },
+        "P": {
+          "min": 120.0,
+          "q1": 126.75,
+          "median": 136.5,
+          "q3": 141.0,
+          "max": 145.0
+        },
+        "K": {
+          "min": 195.0,
+          "q1": 197.0,
+          "median": 200.0,
+          "q3": 203.0,
+          "max": 205.0
+        },
+        "temperature": {
+          "min": 21.04,
+          "q1": 22.16,
+          "median": 22.63,
+          "q3": 23.34,
+          "max": 24.0
+        },
+        "humidity": {
+          "min": 90.03,
+          "q1": 90.97,
+          "median": 92.42,
+          "q3": 93.51,
+          "max": 94.92
+        },
+        "ph": {
+          "min": 5.51,
+          "q1": 5.71,
+          "median": 5.89,
+          "q3": 6.14,
+          "max": 6.5
+        },
+        "rainfall": {
+          "min": 100.12,
+          "q1": 106.07,
+          "median": 112.98,
+          "q3": 118.45,
+          "max": 124.98
+        }
+      }
+    },
+    "arecanut": {
+      "crop_id": "arecanut",
+      "display_name": "Arecanut",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Arecanut"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 10,
+      "yield_records": 1351,
+      "median_yield_tonnes_ha": 1.0841,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "arecanut_processed": {
+      "crop_id": "arecanut_processed",
+      "display_name": "Arecanut Processed",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Arcanut (Processed)"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 1,
+      "yield_records": 20,
+      "median_yield_tonnes_ha": 1.3973,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "arecanut_raw": {
+      "crop_id": "arecanut_raw",
+      "display_name": "Arecanut Raw",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Atcanut (Raw)"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 1,
+      "yield_records": 20,
+      "median_yield_tonnes_ha": 6.7,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "bajra": {
+      "crop_id": "bajra",
+      "display_name": "Bajra",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Bajra"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year"
+      ],
+      "state_count": 20,
+      "yield_records": 5514,
+      "median_yield_tonnes_ha": 1.0575,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "banana": {
+      "crop_id": "banana",
+      "display_name": "Banana",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Banana",
+        "banana"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 18,
+      "yield_records": 3102,
+      "median_yield_tonnes_ha": 22.0,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 80.0,
+          "q1": 92.0,
+          "median": 100.5,
+          "q3": 108.25,
+          "max": 120.0
+        },
+        "P": {
+          "min": 70.0,
+          "q1": 75.0,
+          "median": 81.0,
+          "q3": 88.0,
+          "max": 95.0
+        },
+        "K": {
+          "min": 45.0,
+          "q1": 47.0,
+          "median": 50.0,
+          "q3": 53.0,
+          "max": 55.0
+        },
+        "temperature": {
+          "min": 25.01,
+          "q1": 26.11,
+          "median": 27.44,
+          "q3": 28.66,
+          "max": 29.91
+        },
+        "humidity": {
+          "min": 75.03,
+          "q1": 78.06,
+          "median": 80.22,
+          "q3": 82.96,
+          "max": 84.98
+        },
+        "ph": {
+          "min": 5.51,
+          "q1": 5.74,
+          "median": 5.99,
+          "q3": 6.21,
+          "max": 6.49
+        },
+        "rainfall": {
+          "min": 90.11,
+          "q1": 96.47,
+          "median": 105.01,
+          "q3": 112.09,
+          "max": 119.85
+        }
+      }
+    },
+    "barley": {
+      "crop_id": "barley",
+      "display_name": "Barley",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Barley"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 14,
+      "yield_records": 4073,
+      "median_yield_tonnes_ha": 1.6802,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "bean": {
+      "crop_id": "bean",
+      "display_name": "Bean",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Bean"
+      ],
+      "seasons": [
+        "Kharif"
+      ],
+      "state_count": 1,
+      "yield_records": 20,
+      "median_yield_tonnes_ha": 1.3333,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "beans_peas_veg": {
+      "crop_id": "beans_peas_veg",
+      "display_name": "Beans Peas Veg",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Beans & Mutter(Vegetable)"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 5,
+      "yield_records": 102,
+      "median_yield_tonnes_ha": 5.116,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "bitter_gourd": {
+      "crop_id": "bitter_gourd",
+      "display_name": "Bitter Gourd",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Bitter Gourd"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 1,
+      "yield_records": 10,
+      "median_yield_tonnes_ha": 5.3741,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "black_pepper": {
+      "crop_id": "black_pepper",
+      "display_name": "Black Pepper",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Black pepper"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 8,
+      "yield_records": 903,
+      "median_yield_tonnes_ha": 0.6219,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "blackgram": {
+      "crop_id": "blackgram",
+      "display_name": "Black Gram (Urad)",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": true,
+      "raw_aliases": [
+        "Blackgram",
+        "Urad",
+        "blackgram"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 27,
+      "yield_records": 9724,
+      "median_yield_tonnes_ha": 0.4645,
+      "price_months": 1,
+      "latest_price_year_month": "2017-01",
+      "latest_median_price_inr_tonne": 61000.0,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 20.0,
+          "q1": 28.75,
+          "median": 41.0,
+          "q3": 52.0,
+          "max": 60.0
+        },
+        "P": {
+          "min": 55.0,
+          "q1": 62.0,
+          "median": 67.0,
+          "q3": 74.0,
+          "max": 80.0
+        },
+        "K": {
+          "min": 15.0,
+          "q1": 16.75,
+          "median": 19.0,
+          "q3": 22.0,
+          "max": 25.0
+        },
+        "temperature": {
+          "min": 25.1,
+          "q1": 27.82,
+          "median": 29.66,
+          "q3": 32.38,
+          "max": 34.95
+        },
+        "humidity": {
+          "min": 60.07,
+          "q1": 63.04,
+          "median": 65.03,
+          "q3": 67.74,
+          "max": 69.96
+        },
+        "ph": {
+          "min": 6.5,
+          "q1": 6.81,
+          "median": 7.17,
+          "q3": 7.42,
+          "max": 7.78
+        },
+        "rainfall": {
+          "min": 60.42,
+          "q1": 64.05,
+          "median": 68.29,
+          "q3": 71.4,
+          "max": 74.92
+        }
+      }
+    },
+    "bottle_gourd": {
+      "crop_id": "bottle_gourd",
+      "display_name": "Bottle Gourd",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Bottle Gourd"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 1,
+      "yield_records": 11,
+      "median_yield_tonnes_ha": 7.2,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "brinjal": {
+      "crop_id": "brinjal",
+      "display_name": "Brinjal",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Brinjal"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year"
+      ],
+      "state_count": 7,
+      "yield_records": 267,
+      "median_yield_tonnes_ha": 9.092,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "cabbage": {
+      "crop_id": "cabbage",
+      "display_name": "Cabbage",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Cabbage"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 3,
+      "yield_records": 97,
+      "median_yield_tonnes_ha": 18.7722,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "cardamom": {
+      "crop_id": "cardamom",
+      "display_name": "Cardamom",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Cardamom"
+      ],
+      "seasons": [
+        "Kharif",
+        "Whole Year"
+      ],
+      "state_count": 5,
+      "yield_records": 319,
+      "median_yield_tonnes_ha": 0.078,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "carrot": {
+      "crop_id": "carrot",
+      "display_name": "Carrot",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Carrot"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 2,
+      "yield_records": 19,
+      "median_yield_tonnes_ha": 7.5,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "cashewnut": {
+      "crop_id": "cashewnut",
+      "display_name": "Cashewnut",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Cashewnut"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 10,
+      "yield_records": 1051,
+      "median_yield_tonnes_ha": 0.3904,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "cashewnut_processed": {
+      "crop_id": "cashewnut_processed",
+      "display_name": "Cashewnut Processed",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Cashewnut Processed"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 1,
+      "yield_records": 19,
+      "median_yield_tonnes_ha": 0.1137,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "cashewnut_raw": {
+      "crop_id": "cashewnut_raw",
+      "display_name": "Cashewnut Raw",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Cashewnut Raw"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 2,
+      "yield_records": 35,
+      "median_yield_tonnes_ha": 0.467,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "castor": {
+      "crop_id": "castor",
+      "display_name": "Castor",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Castor seed"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 17,
+      "yield_records": 3198,
+      "median_yield_tonnes_ha": 0.5,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "cauliflower": {
+      "crop_id": "cauliflower",
+      "display_name": "Cauliflower",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Cauliflower"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 1,
+      "yield_records": 18,
+      "median_yield_tonnes_ha": 8.6,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "chickpea": {
+      "crop_id": "chickpea",
+      "display_name": "Chickpea (Gram)",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": true,
+      "raw_aliases": [
+        "Gram",
+        "chickpea"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 26,
+      "yield_records": 7351,
+      "median_yield_tonnes_ha": 0.8182,
+      "price_months": 47,
+      "latest_price_year_month": "2026-12",
+      "latest_median_price_inr_tonne": 66007.45,
+      "latest_msp_inr_tonne": 58750.0,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 20.0,
+          "q1": 30.0,
+          "median": 39.0,
+          "q3": 52.0,
+          "max": 60.0
+        },
+        "P": {
+          "min": 55.0,
+          "q1": 61.0,
+          "median": 68.0,
+          "q3": 74.0,
+          "max": 80.0
+        },
+        "K": {
+          "min": 75.0,
+          "q1": 77.0,
+          "median": 79.0,
+          "q3": 83.0,
+          "max": 85.0
+        },
+        "temperature": {
+          "min": 17.02,
+          "q1": 17.88,
+          "median": 18.88,
+          "q3": 19.71,
+          "max": 21.0
+        },
+        "humidity": {
+          "min": 14.26,
+          "q1": 15.39,
+          "median": 16.66,
+          "q3": 18.27,
+          "max": 19.97
+        },
+        "ph": {
+          "min": 5.99,
+          "q1": 6.6,
+          "median": 7.36,
+          "q3": 7.86,
+          "max": 8.87
+        },
+        "rainfall": {
+          "min": 65.11,
+          "q1": 73.61,
+          "median": 79.69,
+          "q3": 85.82,
+          "max": 94.78
+        }
+      }
+    },
+    "citrus_fruit": {
+      "crop_id": "citrus_fruit",
+      "display_name": "Citrus Fruit",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Citrus Fruit"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 6,
+      "yield_records": 180,
+      "median_yield_tonnes_ha": 4.7471,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "coconut": {
+      "crop_id": "coconut",
+      "display_name": "Coconut",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Coconut",
+        "coconut"
+      ],
+      "seasons": [
+        "Kharif",
+        "Whole Year"
+      ],
+      "state_count": 12,
+      "yield_records": 1927,
+      "median_yield_tonnes_ha": 7.114,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 0.0,
+          "q1": 13.75,
+          "median": 24.0,
+          "q3": 31.0,
+          "max": 40.0
+        },
+        "P": {
+          "min": 5.0,
+          "q1": 9.75,
+          "median": 15.5,
+          "q3": 24.25,
+          "max": 30.0
+        },
+        "K": {
+          "min": 25.0,
+          "q1": 29.0,
+          "median": 31.0,
+          "q3": 33.0,
+          "max": 35.0
+        },
+        "temperature": {
+          "min": 25.01,
+          "q1": 26.27,
+          "median": 27.39,
+          "q3": 28.6,
+          "max": 29.87
+        },
+        "humidity": {
+          "min": 90.02,
+          "q1": 92.54,
+          "median": 94.96,
+          "q3": 96.76,
+          "max": 99.98
+        },
+        "ph": {
+          "min": 5.5,
+          "q1": 5.73,
+          "median": 5.99,
+          "q3": 6.21,
+          "max": 6.47
+        },
+        "rainfall": {
+          "min": 131.09,
+          "q1": 149.13,
+          "median": 172.0,
+          "q3": 202.35,
+          "max": 225.63
+        }
+      }
+    },
+    "coffee": {
+      "crop_id": "coffee",
+      "display_name": "Coffee",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Coffee",
+        "coffee"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 1,
+      "yield_records": 6,
+      "median_yield_tonnes_ha": 0.7398,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 80.0,
+          "q1": 89.0,
+          "median": 103.0,
+          "q3": 112.0,
+          "max": 120.0
+        },
+        "P": {
+          "min": 15.0,
+          "q1": 23.0,
+          "median": 29.0,
+          "q3": 34.25,
+          "max": 40.0
+        },
+        "K": {
+          "min": 25.0,
+          "q1": 27.0,
+          "median": 30.0,
+          "q3": 33.0,
+          "max": 35.0
+        },
+        "temperature": {
+          "min": 23.06,
+          "q1": 24.22,
+          "median": 25.66,
+          "q3": 26.74,
+          "max": 27.92
+        },
+        "humidity": {
+          "min": 50.05,
+          "q1": 53.81,
+          "median": 57.65,
+          "q3": 63.58,
+          "max": 69.95
+        },
+        "ph": {
+          "min": 6.02,
+          "q1": 6.43,
+          "median": 6.8,
+          "q3": 7.13,
+          "max": 7.49
+        },
+        "rainfall": {
+          "min": 115.16,
+          "q1": 136.01,
+          "median": 157.77,
+          "q3": 181.47,
+          "max": 199.47
+        }
+      }
+    },
+    "colocasia": {
+      "crop_id": "colocasia",
+      "display_name": "Colocasia",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Colocosia"
+      ],
+      "seasons": [
+        "Kharif"
+      ],
+      "state_count": 1,
+      "yield_records": 11,
+      "median_yield_tonnes_ha": 9.5088,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "coriander": {
+      "crop_id": "coriander",
+      "display_name": "Coriander",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Coriander"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 15,
+      "yield_records": 3289,
+      "median_yield_tonnes_ha": 0.4783,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "cotton": {
+      "crop_id": "cotton",
+      "display_name": "Cotton (Lint)",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": true,
+      "raw_aliases": [
+        "Cotton",
+        "Cotton(lint)",
+        "cotton"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 25,
+      "yield_records": 4546,
+      "median_yield_tonnes_ha": 1.2991,
+      "price_months": 36,
+      "latest_price_year_month": "2026-12",
+      "latest_median_price_inr_tonne": 82755.45,
+      "latest_msp_inr_tonne": 82670.0,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 100.0,
+          "q1": 107.75,
+          "median": 117.0,
+          "q3": 127.5,
+          "max": 140.0
+        },
+        "P": {
+          "min": 35.0,
+          "q1": 40.0,
+          "median": 46.0,
+          "q3": 52.0,
+          "max": 60.0
+        },
+        "K": {
+          "min": 15.0,
+          "q1": 17.0,
+          "median": 19.0,
+          "q3": 22.0,
+          "max": 25.0
+        },
+        "temperature": {
+          "min": 22.0,
+          "q1": 23.02,
+          "median": 23.96,
+          "q3": 24.97,
+          "max": 25.99
+        },
+        "humidity": {
+          "min": 75.01,
+          "q1": 77.04,
+          "median": 80.01,
+          "q3": 82.36,
+          "max": 84.88
+        },
+        "ph": {
+          "min": 5.8,
+          "q1": 6.36,
+          "median": 6.84,
+          "q3": 7.43,
+          "max": 7.99
+        },
+        "rainfall": {
+          "min": 60.65,
+          "q1": 70.89,
+          "median": 80.24,
+          "q3": 90.42,
+          "max": 99.93
+        }
+      }
+    },
+    "cowpea": {
+      "crop_id": "cowpea",
+      "display_name": "Cowpea",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Cowpea(Lobia)"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Summer"
+      ],
+      "state_count": 5,
+      "yield_records": 517,
+      "median_yield_tonnes_ha": 0.3667,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "drumstick": {
+      "crop_id": "drumstick",
+      "display_name": "Drumstick",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Drum Stick"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 2,
+      "yield_records": 58,
+      "median_yield_tonnes_ha": 0.9632,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "dry_chillies": {
+      "crop_id": "dry_chillies",
+      "display_name": "Dry Chillies",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Dry chillies"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 24,
+      "yield_records": 6185,
+      "median_yield_tonnes_ha": 0.9018,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "dry_ginger": {
+      "crop_id": "dry_ginger",
+      "display_name": "Dry Ginger",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Dry ginger"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 23,
+      "yield_records": 2867,
+      "median_yield_tonnes_ha": 2.2,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "garlic": {
+      "crop_id": "garlic",
+      "display_name": "Garlic",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Garlic"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 18,
+      "yield_records": 3191,
+      "median_yield_tonnes_ha": 2.88,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "ginger": {
+      "crop_id": "ginger",
+      "display_name": "Ginger",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Ginger"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 8,
+      "yield_records": 232,
+      "median_yield_tonnes_ha": 8.6062,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "grapes": {
+      "crop_id": "grapes",
+      "display_name": "Grapes",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Grapes",
+        "grapes"
+      ],
+      "seasons": [
+        "Kharif",
+        "Whole Year"
+      ],
+      "state_count": 6,
+      "yield_records": 110,
+      "median_yield_tonnes_ha": 23.9483,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 0.0,
+          "q1": 11.75,
+          "median": 24.0,
+          "q3": 35.0,
+          "max": 40.0
+        },
+        "P": {
+          "min": 120.0,
+          "q1": 125.75,
+          "median": 133.0,
+          "q3": 139.0,
+          "max": 145.0
+        },
+        "K": {
+          "min": 195.0,
+          "q1": 197.0,
+          "median": 201.0,
+          "q3": 203.0,
+          "max": 205.0
+        },
+        "temperature": {
+          "min": 8.83,
+          "q1": 16.21,
+          "median": 23.02,
+          "q3": 30.82,
+          "max": 41.95
+        },
+        "humidity": {
+          "min": 80.02,
+          "q1": 80.86,
+          "median": 81.72,
+          "q3": 82.9,
+          "max": 83.98
+        },
+        "ph": {
+          "min": 5.51,
+          "q1": 5.78,
+          "median": 6.0,
+          "q3": 6.31,
+          "max": 6.5
+        },
+        "rainfall": {
+          "min": 65.01,
+          "q1": 66.84,
+          "median": 69.54,
+          "q3": 71.61,
+          "max": 74.92
+        }
+      }
+    },
+    "groundnut": {
+      "crop_id": "groundnut",
+      "display_name": "Groundnut",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": true,
+      "raw_aliases": [
+        "Groundnut"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 27,
+      "yield_records": 8899,
+      "median_yield_tonnes_ha": 1.0602,
+      "price_months": 36,
+      "latest_price_year_month": "2026-12",
+      "latest_median_price_inr_tonne": 74401.35,
+      "latest_msp_inr_tonne": 75170.0,
+      "soil_optimal_ranges": null
+    },
+    "guar_seed": {
+      "crop_id": "guar_seed",
+      "display_name": "Guar Seed",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Guar seed"
+      ],
+      "seasons": [
+        "Kharif",
+        "Whole Year"
+      ],
+      "state_count": 6,
+      "yield_records": 1221,
+      "median_yield_tonnes_ha": 0.8143,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "horsegram": {
+      "crop_id": "horsegram",
+      "display_name": "Horsegram",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Horse-gram"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 14,
+      "yield_records": 3795,
+      "median_yield_tonnes_ha": 0.4,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "jackfruit": {
+      "crop_id": "jackfruit",
+      "display_name": "Jackfruit",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Jack Fruit"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 3,
+      "yield_records": 97,
+      "median_yield_tonnes_ha": 9.6486,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "jobster": {
+      "crop_id": "jobster",
+      "display_name": "Jobster",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Jobster"
+      ],
+      "seasons": [
+        "Kharif"
+      ],
+      "state_count": 1,
+      "yield_records": 9,
+      "median_yield_tonnes_ha": 1.0,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "jowar": {
+      "crop_id": "jowar",
+      "display_name": "Jowar",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Jowar"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year"
+      ],
+      "state_count": 22,
+      "yield_records": 7078,
+      "median_yield_tonnes_ha": 0.9762,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "jute": {
+      "crop_id": "jute",
+      "display_name": "Jute",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Jute",
+        "jute"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer"
+      ],
+      "state_count": 10,
+      "yield_records": 835,
+      "median_yield_tonnes_ha": 7.62,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 60.0,
+          "q1": 70.0,
+          "median": 78.0,
+          "q3": 88.25,
+          "max": 100.0
+        },
+        "P": {
+          "min": 35.0,
+          "q1": 41.0,
+          "median": 46.0,
+          "q3": 53.25,
+          "max": 60.0
+        },
+        "K": {
+          "min": 35.0,
+          "q1": 37.0,
+          "median": 40.0,
+          "q3": 43.0,
+          "max": 45.0
+        },
+        "temperature": {
+          "min": 23.09,
+          "q1": 23.89,
+          "median": 24.97,
+          "q3": 25.89,
+          "max": 26.99
+        },
+        "humidity": {
+          "min": 70.88,
+          "q1": 74.59,
+          "median": 79.47,
+          "q3": 83.23,
+          "max": 89.89
+        },
+        "ph": {
+          "min": 6.0,
+          "q1": 6.35,
+          "median": 6.71,
+          "q3": 7.13,
+          "max": 7.49
+        },
+        "rainfall": {
+          "min": 150.24,
+          "q1": 161.09,
+          "median": 175.59,
+          "q3": 187.64,
+          "max": 199.84
+        }
+      }
+    },
+    "jute_mesta": {
+      "crop_id": "jute_mesta",
+      "display_name": "Jute Mesta",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Jute & mesta"
+      ],
+      "seasons": [
+        "Kharif",
+        "Whole Year"
+      ],
+      "state_count": 1,
+      "yield_records": 20,
+      "median_yield_tonnes_ha": 8.0196,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "khesari": {
+      "crop_id": "khesari",
+      "display_name": "Khesari",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Khesari"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 4,
+      "yield_records": 1354,
+      "median_yield_tonnes_ha": 0.7692,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "kidneybeans": {
+      "crop_id": "kidneybeans",
+      "display_name": "Kidney Bean (Rajma)",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Rajmash Kholar",
+        "kidneybeans"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi"
+      ],
+      "state_count": 1,
+      "yield_records": 18,
+      "median_yield_tonnes_ha": 1.2516,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 0.0,
+          "q1": 11.75,
+          "median": 22.0,
+          "q3": 28.0,
+          "max": 40.0
+        },
+        "P": {
+          "min": 55.0,
+          "q1": 61.0,
+          "median": 67.0,
+          "q3": 74.0,
+          "max": 80.0
+        },
+        "K": {
+          "min": 15.0,
+          "q1": 17.0,
+          "median": 20.0,
+          "q3": 22.25,
+          "max": 25.0
+        },
+        "temperature": {
+          "min": 15.33,
+          "q1": 18.29,
+          "median": 19.92,
+          "q3": 22.0,
+          "max": 24.92
+        },
+        "humidity": {
+          "min": 18.09,
+          "q1": 19.74,
+          "median": 21.35,
+          "q3": 23.36,
+          "max": 24.97
+        },
+        "ph": {
+          "min": 5.5,
+          "q1": 5.62,
+          "median": 5.75,
+          "q3": 5.87,
+          "max": 6.0
+        },
+        "rainfall": {
+          "min": 60.28,
+          "q1": 85.82,
+          "median": 107.4,
+          "q3": 129.4,
+          "max": 149.74
+        }
+      }
+    },
+    "korra": {
+      "crop_id": "korra",
+      "display_name": "Korra",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Korra"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi"
+      ],
+      "state_count": 3,
+      "yield_records": 126,
+      "median_yield_tonnes_ha": 0.7078,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "lemon": {
+      "crop_id": "lemon",
+      "display_name": "Lemon",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Lemon"
+      ],
+      "seasons": [
+        "Kharif"
+      ],
+      "state_count": 1,
+      "yield_records": 36,
+      "median_yield_tonnes_ha": 7.356,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "lentil": {
+      "crop_id": "lentil",
+      "display_name": "Lentil (Masoor)",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Lentil",
+        "Masoor",
+        "lentil"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 21,
+      "yield_records": 4113,
+      "median_yield_tonnes_ha": 0.6815,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 0.0,
+          "q1": 9.0,
+          "median": 16.5,
+          "q3": 29.25,
+          "max": 40.0
+        },
+        "P": {
+          "min": 55.0,
+          "q1": 61.75,
+          "median": 68.0,
+          "q3": 75.0,
+          "max": 80.0
+        },
+        "K": {
+          "min": 15.0,
+          "q1": 17.0,
+          "median": 19.0,
+          "q3": 22.0,
+          "max": 25.0
+        },
+        "temperature": {
+          "min": 18.06,
+          "q1": 21.72,
+          "median": 24.95,
+          "q3": 27.43,
+          "max": 29.94
+        },
+        "humidity": {
+          "min": 60.09,
+          "q1": 62.49,
+          "median": 64.09,
+          "q3": 67.44,
+          "max": 69.92
+        },
+        "ph": {
+          "min": 5.92,
+          "q1": 6.49,
+          "median": 6.95,
+          "q3": 7.39,
+          "max": 7.84
+        },
+        "rainfall": {
+          "min": 35.03,
+          "q1": 41.57,
+          "median": 46.55,
+          "q3": 50.0,
+          "max": 54.94
+        }
+      }
+    },
+    "linseed": {
+      "crop_id": "linseed",
+      "display_name": "Linseed",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Linseed"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 18,
+      "yield_records": 4320,
+      "median_yield_tonnes_ha": 0.4613,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "maize": {
+      "crop_id": "maize",
+      "display_name": "Maize",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": true,
+      "raw_aliases": [
+        "Maize",
+        "maize"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 31,
+      "yield_records": 13855,
+      "median_yield_tonnes_ha": 1.8101,
+      "price_months": 38,
+      "latest_price_year_month": "2026-12",
+      "latest_median_price_inr_tonne": 24006.85,
+      "latest_msp_inr_tonne": 24100.0,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 60.0,
+          "q1": 67.75,
+          "median": 76.0,
+          "q3": 87.0,
+          "max": 100.0
+        },
+        "P": {
+          "min": 35.0,
+          "q1": 42.75,
+          "median": 48.5,
+          "q3": 56.0,
+          "max": 60.0
+        },
+        "K": {
+          "min": 15.0,
+          "q1": 17.0,
+          "median": 20.0,
+          "q3": 22.0,
+          "max": 25.0
+        },
+        "temperature": {
+          "min": 18.04,
+          "q1": 19.82,
+          "median": 22.84,
+          "q3": 24.9,
+          "max": 26.55
+        },
+        "humidity": {
+          "min": 55.28,
+          "q1": 60.58,
+          "median": 65.3,
+          "q3": 69.43,
+          "max": 74.83
+        },
+        "ph": {
+          "min": 5.51,
+          "q1": 5.85,
+          "median": 6.26,
+          "q3": 6.6,
+          "max": 7.0
+        },
+        "rainfall": {
+          "min": 60.65,
+          "q1": 70.38,
+          "median": 83.47,
+          "q3": 99.88,
+          "max": 109.75
+        }
+      }
+    },
+    "mango": {
+      "crop_id": "mango",
+      "display_name": "Mango",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Mango",
+        "mango"
+      ],
+      "seasons": [
+        "Kharif",
+        "Whole Year"
+      ],
+      "state_count": 10,
+      "yield_records": 331,
+      "median_yield_tonnes_ha": 4.7616,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 0.0,
+          "q1": 9.0,
+          "median": 21.0,
+          "q3": 30.25,
+          "max": 40.0
+        },
+        "P": {
+          "min": 15.0,
+          "q1": 19.75,
+          "median": 27.5,
+          "q3": 35.0,
+          "max": 40.0
+        },
+        "K": {
+          "min": 25.0,
+          "q1": 27.0,
+          "median": 30.0,
+          "q3": 32.0,
+          "max": 35.0
+        },
+        "temperature": {
+          "min": 27.0,
+          "q1": 28.91,
+          "median": 31.3,
+          "q3": 33.38,
+          "max": 35.99
+        },
+        "humidity": {
+          "min": 45.02,
+          "q1": 47.93,
+          "median": 50.28,
+          "q3": 52.48,
+          "max": 54.96
+        },
+        "ph": {
+          "min": 4.51,
+          "q1": 5.18,
+          "median": 5.74,
+          "q3": 6.42,
+          "max": 6.97
+        },
+        "rainfall": {
+          "min": 89.29,
+          "q1": 91.61,
+          "median": 94.91,
+          "q3": 97.48,
+          "max": 100.81
+        }
+      }
+    },
+    "mesta": {
+      "crop_id": "mesta",
+      "display_name": "Mesta",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Mesta"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 14,
+      "yield_records": 1767,
+      "median_yield_tonnes_ha": 5.0,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "mothbeans": {
+      "crop_id": "mothbeans",
+      "display_name": "Moth Bean",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Moth",
+        "mothbeans"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 9,
+      "yield_records": 752,
+      "median_yield_tonnes_ha": 0.3333,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 0.0,
+          "q1": 11.0,
+          "median": 22.0,
+          "q3": 30.25,
+          "max": 40.0
+        },
+        "P": {
+          "min": 35.0,
+          "q1": 42.75,
+          "median": 48.5,
+          "q3": 55.0,
+          "max": 60.0
+        },
+        "K": {
+          "min": 15.0,
+          "q1": 18.0,
+          "median": 20.0,
+          "q3": 23.0,
+          "max": 25.0
+        },
+        "temperature": {
+          "min": 24.02,
+          "q1": 26.43,
+          "median": 28.37,
+          "q3": 30.12,
+          "max": 32.0
+        },
+        "humidity": {
+          "min": 40.01,
+          "q1": 46.73,
+          "median": 53.67,
+          "q3": 59.44,
+          "max": 64.96
+        },
+        "ph": {
+          "min": 3.5,
+          "q1": 5.38,
+          "median": 7.22,
+          "q3": 8.37,
+          "max": 9.94
+        },
+        "rainfall": {
+          "min": 30.92,
+          "q1": 37.99,
+          "median": 51.18,
+          "q3": 64.19,
+          "max": 74.44
+        }
+      }
+    },
+    "mungbean": {
+      "crop_id": "mungbean",
+      "display_name": "Mung Bean (Moong)",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": true,
+      "raw_aliases": [
+        "Moong",
+        "Moong(Green Gram)",
+        "mungbean"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 25,
+      "yield_records": 10212,
+      "median_yield_tonnes_ha": 0.4264,
+      "price_months": 1,
+      "latest_price_year_month": "2017-01",
+      "latest_median_price_inr_tonne": 45155.0,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 0.0,
+          "q1": 10.0,
+          "median": 22.0,
+          "q3": 31.0,
+          "max": 40.0
+        },
+        "P": {
+          "min": 35.0,
+          "q1": 40.0,
+          "median": 47.0,
+          "q3": 54.25,
+          "max": 60.0
+        },
+        "K": {
+          "min": 15.0,
+          "q1": 17.0,
+          "median": 20.0,
+          "q3": 22.0,
+          "max": 25.0
+        },
+        "temperature": {
+          "min": 27.01,
+          "q1": 27.88,
+          "median": 28.44,
+          "q3": 29.25,
+          "max": 29.91
+        },
+        "humidity": {
+          "min": 80.03,
+          "q1": 83.43,
+          "median": 85.95,
+          "q3": 87.83,
+          "max": 90.0
+        },
+        "ph": {
+          "min": 6.22,
+          "q1": 6.47,
+          "median": 6.7,
+          "q3": 6.98,
+          "max": 7.2
+        },
+        "rainfall": {
+          "min": 36.12,
+          "q1": 43.1,
+          "median": 49.03,
+          "q3": 54.84,
+          "max": 59.87
+        }
+      }
+    },
+    "muskmelon": {
+      "crop_id": "muskmelon",
+      "display_name": "Muskmelon",
+      "has_soil_profile": true,
+      "has_yield_history": false,
+      "has_price_history": false,
+      "raw_aliases": [
+        "muskmelon"
+      ],
+      "seasons": [],
+      "state_count": 0,
+      "yield_records": 0,
+      "median_yield_tonnes_ha": null,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 80.0,
+          "q1": 89.0,
+          "median": 100.0,
+          "q3": 111.0,
+          "max": 120.0
+        },
+        "P": {
+          "min": 5.0,
+          "q1": 12.0,
+          "median": 18.0,
+          "q3": 25.0,
+          "max": 30.0
+        },
+        "K": {
+          "min": 45.0,
+          "q1": 47.0,
+          "median": 50.0,
+          "q3": 52.25,
+          "max": 55.0
+        },
+        "temperature": {
+          "min": 27.02,
+          "q1": 27.96,
+          "median": 28.85,
+          "q3": 29.37,
+          "max": 29.94
+        },
+        "humidity": {
+          "min": 90.02,
+          "q1": 90.96,
+          "median": 92.11,
+          "q3": 93.79,
+          "max": 94.96
+        },
+        "ph": {
+          "min": 6.0,
+          "q1": 6.16,
+          "median": 6.35,
+          "q3": 6.55,
+          "max": 6.78
+        },
+        "rainfall": {
+          "min": 20.21,
+          "q1": 22.07,
+          "median": 24.72,
+          "q3": 26.86,
+          "max": 29.87
+        }
+      }
+    },
+    "mustard": {
+      "crop_id": "mustard",
+      "display_name": "Rapeseed & Mustard",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": true,
+      "raw_aliases": [
+        "Mustard",
+        "Rapeseed &Mustard"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 29,
+      "yield_records": 7585,
+      "median_yield_tonnes_ha": 0.723,
+      "price_months": 36,
+      "latest_price_year_month": "2026-12",
+      "latest_median_price_inr_tonne": 70913.1,
+      "latest_msp_inr_tonne": 62000.0,
+      "soil_optimal_ranges": null
+    },
+    "niger_seed": {
+      "crop_id": "niger_seed",
+      "display_name": "Niger Seed",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Niger seed"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 12,
+      "yield_records": 1993,
+      "median_yield_tonnes_ha": 0.2868,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "okra": {
+      "crop_id": "okra",
+      "display_name": "Okra",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Bhindi"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 5,
+      "yield_records": 116,
+      "median_yield_tonnes_ha": 7.0,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "onion": {
+      "crop_id": "onion",
+      "display_name": "Onion",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": true,
+      "raw_aliases": [
+        "Onion"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 21,
+      "yield_records": 7154,
+      "median_yield_tonnes_ha": 10.3666,
+      "price_months": 36,
+      "latest_price_year_month": "2026-12",
+      "latest_median_price_inr_tonne": 23186.4,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "orange": {
+      "crop_id": "orange",
+      "display_name": "Orange",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Orange",
+        "orange"
+      ],
+      "seasons": [
+        "Kharif",
+        "Whole Year"
+      ],
+      "state_count": 5,
+      "yield_records": 237,
+      "median_yield_tonnes_ha": 9.9698,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 0.0,
+          "q1": 9.0,
+          "median": 19.0,
+          "q3": 31.0,
+          "max": 40.0
+        },
+        "P": {
+          "min": 5.0,
+          "q1": 9.0,
+          "median": 16.0,
+          "q3": 23.0,
+          "max": 30.0
+        },
+        "K": {
+          "min": 5.0,
+          "q1": 8.0,
+          "median": 10.0,
+          "q3": 12.25,
+          "max": 15.0
+        },
+        "temperature": {
+          "min": 10.01,
+          "q1": 17.05,
+          "median": 22.9,
+          "q3": 29.55,
+          "max": 34.91
+        },
+        "humidity": {
+          "min": 90.01,
+          "q1": 91.03,
+          "median": 91.96,
+          "q3": 93.37,
+          "max": 94.96
+        },
+        "ph": {
+          "min": 6.01,
+          "q1": 6.48,
+          "median": 7.02,
+          "q3": 7.52,
+          "max": 8.0
+        },
+        "rainfall": {
+          "min": 100.17,
+          "q1": 106.22,
+          "median": 110.68,
+          "q3": 115.57,
+          "max": 119.69
+        }
+      }
+    },
+    "papaya": {
+      "crop_id": "papaya",
+      "display_name": "Papaya",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Papaya",
+        "papaya"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 10,
+      "yield_records": 412,
+      "median_yield_tonnes_ha": 17.8718,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 31.0,
+          "q1": 39.0,
+          "median": 49.0,
+          "q3": 59.25,
+          "max": 70.0
+        },
+        "P": {
+          "min": 46.0,
+          "q1": 54.0,
+          "median": 60.0,
+          "q3": 65.0,
+          "max": 70.0
+        },
+        "K": {
+          "min": 45.0,
+          "q1": 47.0,
+          "median": 50.0,
+          "q3": 52.0,
+          "max": 55.0
+        },
+        "temperature": {
+          "min": 23.01,
+          "q1": 28.55,
+          "median": 33.26,
+          "q3": 39.07,
+          "max": 43.68
+        },
+        "humidity": {
+          "min": 90.04,
+          "q1": 91.17,
+          "median": 92.68,
+          "q3": 93.51,
+          "max": 94.94
+        },
+        "ph": {
+          "min": 6.5,
+          "q1": 6.62,
+          "median": 6.74,
+          "q3": 6.84,
+          "max": 6.99
+        },
+        "rainfall": {
+          "min": 40.35,
+          "q1": 81.94,
+          "median": 139.0,
+          "q3": 202.39,
+          "max": 248.86
+        }
+      }
+    },
+    "peas_beans": {
+      "crop_id": "peas_beans",
+      "display_name": "Peas Beans",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Peas & beans (Pulses)"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 18,
+      "yield_records": 4169,
+      "median_yield_tonnes_ha": 0.9272,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "perilla": {
+      "crop_id": "perilla",
+      "display_name": "Perilla",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Perilla"
+      ],
+      "seasons": [
+        "Kharif"
+      ],
+      "state_count": 1,
+      "yield_records": 9,
+      "median_yield_tonnes_ha": 0.6,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "pigeonpeas": {
+      "crop_id": "pigeonpeas",
+      "display_name": "Pigeon Pea (Arhar/Tur)",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": true,
+      "raw_aliases": [
+        "Arhar/Tur",
+        "pigeonpeas"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 29,
+      "yield_records": 7596,
+      "median_yield_tonnes_ha": 0.7403,
+      "price_months": 38,
+      "latest_price_year_month": "2026-12",
+      "latest_median_price_inr_tonne": 93161.75,
+      "latest_msp_inr_tonne": 84500.0,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 0.0,
+          "q1": 10.0,
+          "median": 20.0,
+          "q3": 30.25,
+          "max": 40.0
+        },
+        "P": {
+          "min": 55.0,
+          "q1": 61.0,
+          "median": 69.5,
+          "q3": 73.25,
+          "max": 80.0
+        },
+        "K": {
+          "min": 15.0,
+          "q1": 18.0,
+          "median": 20.0,
+          "q3": 23.0,
+          "max": 25.0
+        },
+        "temperature": {
+          "min": 18.32,
+          "q1": 22.87,
+          "median": 28.93,
+          "q3": 31.47,
+          "max": 36.98
+        },
+        "humidity": {
+          "min": 30.4,
+          "q1": 38.37,
+          "median": 47.2,
+          "q3": 57.0,
+          "max": 69.69
+        },
+        "ph": {
+          "min": 4.55,
+          "q1": 5.0,
+          "median": 5.69,
+          "q3": 6.42,
+          "max": 7.45
+        },
+        "rainfall": {
+          "min": 90.05,
+          "q1": 122.35,
+          "median": 154.31,
+          "q3": 177.91,
+          "max": 198.83
+        }
+      }
+    },
+    "pineapple": {
+      "crop_id": "pineapple",
+      "display_name": "Pineapple",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Pineapple"
+      ],
+      "seasons": [
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 6,
+      "yield_records": 247,
+      "median_yield_tonnes_ha": 14.6471,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "pome_fruit": {
+      "crop_id": "pome_fruit",
+      "display_name": "Pome Fruit",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Pome Fruit"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 5,
+      "yield_records": 156,
+      "median_yield_tonnes_ha": 5.5339,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "pomegranate": {
+      "crop_id": "pomegranate",
+      "display_name": "Pomegranate",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Pome Granet",
+        "pomegranate"
+      ],
+      "seasons": [
+        "Kharif"
+      ],
+      "state_count": 1,
+      "yield_records": 21,
+      "median_yield_tonnes_ha": 13.4,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 0.0,
+          "q1": 8.0,
+          "median": 18.0,
+          "q3": 29.25,
+          "max": 40.0
+        },
+        "P": {
+          "min": 5.0,
+          "q1": 13.0,
+          "median": 20.0,
+          "q3": 25.0,
+          "max": 30.0
+        },
+        "K": {
+          "min": 35.0,
+          "q1": 38.0,
+          "median": 40.0,
+          "q3": 43.0,
+          "max": 45.0
+        },
+        "temperature": {
+          "min": 18.07,
+          "q1": 19.8,
+          "median": 22.35,
+          "q3": 23.89,
+          "max": 24.96
+        },
+        "humidity": {
+          "min": 85.13,
+          "q1": 88.1,
+          "median": 89.91,
+          "q3": 92.43,
+          "max": 95.0
+        },
+        "ph": {
+          "min": 5.56,
+          "q1": 5.97,
+          "median": 6.43,
+          "q3": 6.89,
+          "max": 7.2
+        },
+        "rainfall": {
+          "min": 102.52,
+          "q1": 104.97,
+          "median": 107.59,
+          "q3": 109.96,
+          "max": 112.48
+        }
+      }
+    },
+    "potato": {
+      "crop_id": "potato",
+      "display_name": "Potato",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": true,
+      "raw_aliases": [
+        "Potato"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 29,
+      "yield_records": 7066,
+      "median_yield_tonnes_ha": 11.0,
+      "price_months": 36,
+      "latest_price_year_month": "2026-12",
+      "latest_median_price_inr_tonne": 19705.55,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "radish": {
+      "crop_id": "radish",
+      "display_name": "Radish",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Redish"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 2,
+      "yield_records": 19,
+      "median_yield_tonnes_ha": 8.92,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "ragi": {
+      "crop_id": "ragi",
+      "display_name": "Ragi",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Ragi"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 20,
+      "yield_records": 4108,
+      "median_yield_tonnes_ha": 1.0653,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "rice": {
+      "crop_id": "rice",
+      "display_name": "Rice (Paddy)",
+      "has_soil_profile": true,
+      "has_yield_history": true,
+      "has_price_history": true,
+      "raw_aliases": [
+        "Paddy",
+        "Rice",
+        "rice"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 33,
+      "yield_records": 15447,
+      "median_yield_tonnes_ha": 1.9487,
+      "price_months": 38,
+      "latest_price_year_month": "2026-12",
+      "latest_median_price_inr_tonne": 31196.1,
+      "latest_msp_inr_tonne": 24410.0,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 60.0,
+          "q1": 69.0,
+          "median": 80.0,
+          "q3": 91.0,
+          "max": 99.0
+        },
+        "P": {
+          "min": 35.0,
+          "q1": 41.0,
+          "median": 47.0,
+          "q3": 54.25,
+          "max": 60.0
+        },
+        "K": {
+          "min": 35.0,
+          "q1": 38.0,
+          "median": 40.0,
+          "q3": 42.0,
+          "max": 45.0
+        },
+        "temperature": {
+          "min": 20.05,
+          "q1": 21.93,
+          "median": 23.73,
+          "q3": 25.51,
+          "max": 26.93
+        },
+        "humidity": {
+          "min": 80.12,
+          "q1": 80.95,
+          "median": 82.19,
+          "q3": 83.47,
+          "max": 84.97
+        },
+        "ph": {
+          "min": 5.01,
+          "q1": 5.87,
+          "median": 6.36,
+          "q3": 7.04,
+          "max": 7.87
+        },
+        "rainfall": {
+          "min": 182.56,
+          "q1": 204.33,
+          "median": 233.12,
+          "q3": 264.13,
+          "max": 298.56
+        }
+      }
+    },
+    "ricebean": {
+      "crop_id": "ricebean",
+      "display_name": "Ricebean",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Ricebean (nagadal)"
+      ],
+      "seasons": [
+        "Kharif"
+      ],
+      "state_count": 1,
+      "yield_records": 10,
+      "median_yield_tonnes_ha": 1.1099,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "rubber": {
+      "crop_id": "rubber",
+      "display_name": "Rubber",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Rubber"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 2,
+      "yield_records": 29,
+      "median_yield_tonnes_ha": 1.1872,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "safflower": {
+      "crop_id": "safflower",
+      "display_name": "Safflower",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Safflower"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 9,
+      "yield_records": 1290,
+      "median_yield_tonnes_ha": 0.5,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "samai": {
+      "crop_id": "samai",
+      "display_name": "Samai",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Samai"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi"
+      ],
+      "state_count": 3,
+      "yield_records": 87,
+      "median_yield_tonnes_ha": 0.529,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "sapota": {
+      "crop_id": "sapota",
+      "display_name": "Sapota",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Sapota"
+      ],
+      "seasons": [
+        "Kharif"
+      ],
+      "state_count": 1,
+      "yield_records": 39,
+      "median_yield_tonnes_ha": 9.407,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "seed_cotton": {
+      "crop_id": "seed_cotton",
+      "display_name": "Seed Cotton (Kapas)",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Kapas"
+      ],
+      "seasons": [
+        "Kharif",
+        "Whole Year"
+      ],
+      "state_count": 3,
+      "yield_records": 12,
+      "median_yield_tonnes_ha": 0.9116,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "sesame": {
+      "crop_id": "sesame",
+      "display_name": "Sesame",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Sesamum"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 28,
+      "yield_records": 8704,
+      "median_yield_tonnes_ha": 0.3333,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "small_millets": {
+      "crop_id": "small_millets",
+      "display_name": "Small Millets",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Small millets"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year"
+      ],
+      "state_count": 24,
+      "yield_records": 4549,
+      "median_yield_tonnes_ha": 0.6,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "soybean": {
+      "crop_id": "soybean",
+      "display_name": "Soybean",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": true,
+      "raw_aliases": [
+        "Soyabean"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 20,
+      "yield_records": 3289,
+      "median_yield_tonnes_ha": 1.0,
+      "price_months": 38,
+      "latest_price_year_month": "2026-12",
+      "latest_median_price_inr_tonne": 55400.55,
+      "latest_msp_inr_tonne": 56200.0,
+      "soil_optimal_ranges": null
+    },
+    "sugarcane": {
+      "crop_id": "sugarcane",
+      "display_name": "Sugarcane",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Sugarcane"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 31,
+      "yield_records": 7952,
+      "median_yield_tonnes_ha": 53.7761,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "sunflower": {
+      "crop_id": "sunflower",
+      "display_name": "Sunflower",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Sunflower"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 22,
+      "yield_records": 5459,
+      "median_yield_tonnes_ha": 0.8,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "sunnhemp": {
+      "crop_id": "sunnhemp",
+      "display_name": "Sunnhemp",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Sannhamp"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 14,
+      "yield_records": 2072,
+      "median_yield_tonnes_ha": 0.5,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "sweet_potato": {
+      "crop_id": "sweet_potato",
+      "display_name": "Sweet Potato",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Sweet potato"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 18,
+      "yield_records": 4109,
+      "median_yield_tonnes_ha": 8.2353,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "tapioca": {
+      "crop_id": "tapioca",
+      "display_name": "Tapioca",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Tapioca"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 13,
+      "yield_records": 1583,
+      "median_yield_tonnes_ha": 11.45,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "tea": {
+      "crop_id": "tea",
+      "display_name": "Tea",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Tea"
+      ],
+      "seasons": [
+        "Kharif",
+        "Whole Year"
+      ],
+      "state_count": 2,
+      "yield_records": 59,
+      "median_yield_tonnes_ha": 2.25,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "tobacco": {
+      "crop_id": "tobacco",
+      "display_name": "Tobacco",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Tobacco"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year"
+      ],
+      "state_count": 20,
+      "yield_records": 2633,
+      "median_yield_tonnes_ha": 1.12,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "tomato": {
+      "crop_id": "tomato",
+      "display_name": "Tomato",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": true,
+      "raw_aliases": [
+        "Tomato"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Whole Year"
+      ],
+      "state_count": 6,
+      "yield_records": 273,
+      "median_yield_tonnes_ha": 9.6365,
+      "price_months": 36,
+      "latest_price_year_month": "2026-12",
+      "latest_median_price_inr_tonne": 22221.05,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "turmeric": {
+      "crop_id": "turmeric",
+      "display_name": "Turmeric",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Turmeric"
+      ],
+      "seasons": [
+        "Autumn",
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 23,
+      "yield_records": 4153,
+      "median_yield_tonnes_ha": 2.0,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "turnip": {
+      "crop_id": "turnip",
+      "display_name": "Turnip",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Turnip"
+      ],
+      "seasons": [
+        "Whole Year"
+      ],
+      "state_count": 1,
+      "yield_records": 6,
+      "median_yield_tonnes_ha": 0.619,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "varagu": {
+      "crop_id": "varagu",
+      "display_name": "Varagu",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": false,
+      "raw_aliases": [
+        "Varagu"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi"
+      ],
+      "state_count": 3,
+      "yield_records": 58,
+      "median_yield_tonnes_ha": 1.0,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": null
+    },
+    "watermelon": {
+      "crop_id": "watermelon",
+      "display_name": "Watermelon",
+      "has_soil_profile": true,
+      "has_yield_history": false,
+      "has_price_history": false,
+      "raw_aliases": [
+        "watermelon"
+      ],
+      "seasons": [],
+      "state_count": 0,
+      "yield_records": 0,
+      "median_yield_tonnes_ha": null,
+      "price_months": 0,
+      "latest_price_year_month": null,
+      "latest_median_price_inr_tonne": null,
+      "latest_msp_inr_tonne": null,
+      "soil_optimal_ranges": {
+        "N": {
+          "min": 80.0,
+          "q1": 89.0,
+          "median": 99.0,
+          "q3": 110.0,
+          "max": 120.0
+        },
+        "P": {
+          "min": 5.0,
+          "q1": 10.0,
+          "median": 17.5,
+          "q3": 23.0,
+          "max": 30.0
+        },
+        "K": {
+          "min": 45.0,
+          "q1": 47.0,
+          "median": 50.5,
+          "q3": 53.0,
+          "max": 55.0
+        },
+        "temperature": {
+          "min": 24.04,
+          "q1": 24.9,
+          "median": 25.6,
+          "q3": 26.26,
+          "max": 26.99
+        },
+        "humidity": {
+          "min": 80.03,
+          "q1": 83.01,
+          "median": 85.03,
+          "q3": 87.64,
+          "max": 89.98
+        },
+        "ph": {
+          "min": 6.0,
+          "q1": 6.26,
+          "median": 6.47,
+          "q3": 6.76,
+          "max": 6.96
+        },
+        "rainfall": {
+          "min": 40.13,
+          "q1": 46.06,
+          "median": 50.67,
+          "q3": 56.41,
+          "max": 59.76
+        }
+      }
+    },
+    "wheat": {
+      "crop_id": "wheat",
+      "display_name": "Wheat",
+      "has_soil_profile": false,
+      "has_yield_history": true,
+      "has_price_history": true,
+      "raw_aliases": [
+        "Wheat"
+      ],
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Whole Year",
+        "Winter"
+      ],
+      "state_count": 29,
+      "yield_records": 8034,
+      "median_yield_tonnes_ha": 1.9225,
+      "price_months": 38,
+      "latest_price_year_month": "2026-12",
+      "latest_median_price_inr_tonne": 31390.3,
+      "latest_msp_inr_tonne": 25850.0,
+      "soil_optimal_ranges": null
+    }
+  }
+}
