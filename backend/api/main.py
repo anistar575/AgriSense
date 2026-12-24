@@ -2,18 +2,18 @@
 AgriSense Phase 7: Production-Hardened FastAPI Backend Server.
 
 Endpoints:
-  - GET    /health                : Lightweight health check for Render/Railway/Docker.
-  - GET    /api/health            : Detailed readiness, model artifacts, LLM & Maps config.
-  - GET    /api/metadata          : States, districts per state, seasons, and crop metadata catalog.
-  - POST   /api/analyze           : Runs the 4-agent LangGraph pipeline and returns full telemetry.
-  - GET    /api/geo/resolve       : Resolves (lat, lng) -> normalized state/district + live weather.
-  - GET    /api/locations         : Lists saved farm plot pins.
-  - POST   /api/locations         : Persists a new labeled farm plot pin.
-  - DELETE /api/locations/{id}    : Removes a saved farm plot pin.
-  - GET    /api/history           : Lists saved prediction summaries (newest first).
-  - GET    /api/history/{id}      : Returns full saved prediction record by ID.
-  - DELETE /api/history/{id}      : Deletes a single prediction record by ID.
-  - DELETE /api/history           : Clears all saved prediction history.
+- GET    /health                : Lightweight health check for Render/Railway/Docker.
+- GET    /api/health            : Detailed readiness, model artifacts, LLM & Maps config.
+- GET    /api/metadata          : States, districts per state, seasons, and crop metadata catalog.
+- POST   /api/analyze           : Runs the 4-agent LangGraph pipeline and returns full telemetry.
+- GET    /api/geo/resolve       : Resolves (lat, lng) -> normalized state/district + live weather.
+- GET    /api/locations         : Lists saved farm plot pins.
+- POST   /api/locations         : Persists a new labeled farm plot pin.
+- DELETE /api/locations/{id}    : Removes a saved farm plot pin.
+- GET    /api/history           : Lists saved prediction summaries (newest first).
+- GET    /api/history/{id}      : Returns full saved prediction record by ID.
+- DELETE /api/history/{id}      : Deletes a single prediction record by ID.
+- DELETE /api/history           : Clears all saved prediction history.
 """
 
 from __future__ import annotations
@@ -81,14 +81,18 @@ REQUIRED_DATASETS = (
 def _parse_cors_origins() -> tuple[list[str], str | None]:
     """
     Parse `ALLOWED_ORIGINS` env var into exact origins list and an optional
-    regex for wildcard subdomain patterns like `https://*.vercel.app`.
-    Never falls back to `["*"]`.
+    regex for wildcard subdomain patterns like `https://*.vercel.app` and
+    `https://*.onrender.com`.
     """
     default_origins = (
         "http://localhost:5173,"
         "http://127.0.0.1:5173,"
         "http://localhost:4173,"
-        "http://127.0.0.1:4173"
+        "http://127.0.0.1:4173,"
+        "https://agrisense-1-mz0d.onrender.com,"
+        "https://agri-sense-orpin-seven.vercel.app,"
+        "https://*.onrender.com,"
+        "https://*.vercel.app"
     )
     raw = os.getenv("ALLOWED_ORIGINS", default_origins)
     exact_origins: list[str] = []
@@ -103,6 +107,14 @@ def _parse_cors_origins() -> tuple[list[str], str | None]:
             regex_parts.append(f"^{escaped}$")
         else:
             exact_origins.append(origin)
+
+    # Always ensure Render & Vercel deployment origins are allowed
+    for required_regex in (
+        r"^https://[a-zA-Z0-9-]+\.onrender\.com$",
+        r"^https://[a-zA-Z0-9-]+\.vercel\.app$",
+    ):
+        if required_regex not in regex_parts:
+            regex_parts.append(required_regex)
 
     if not exact_origins and not regex_parts:
         exact_origins = ["http://localhost:5173", "http://127.0.0.1:5173"]
